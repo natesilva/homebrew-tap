@@ -1,6 +1,6 @@
 cask "boxcar" do
-  version "1.9"
-  sha256 "085f9278a30d3bcb63e3f5790bbf146fb16e1fe7b2e507ca0c4cab2de9d5eda6"
+  version "1.10"
+  sha256 "c92b166b820b104e76acf4f1ba4c6560d42d0290fa01ed654ae73263c7218440"
 
   url "https://github.com/natesilva/boxcar/releases/download/v#{version}/Boxcar-#{version}.zip"
   name "Boxcar"
