@@ -1,6 +1,6 @@
 cask "askkey" do
-  version "0.4.0"
-  sha256 "8c095cee37b19b0aa14b855be9c1fcb0134d15e847d44e8d085c047b561b1dbc"
+  version "0.5.0"
+  sha256 "76da104cd6b53ca2830bbba819fca4bc4197a08a5c4a84c3552c5e490799b028"
 
   url "https://github.com/natesilva/askkey/releases/download/v#{version}/askkey-#{version}.zip"
   name "askkey"
