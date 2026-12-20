@@ -18,4 +18,6 @@ cask "askkey" do
   app "askkey.app"
   binary "askkey.app/Contents/MacOS/askkey"
   binary "askkey.app/Contents/MacOS/askkey", target: "ak"
+
+  zap trash: "~/Library/Preferences/com.natesilva.askkey.plist"
 end
